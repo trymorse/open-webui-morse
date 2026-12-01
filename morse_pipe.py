@@ -2,8 +2,8 @@
 title: Morse
 author: Morse
 author_url: https://trymorse.ai/inference
-description: Private, OpenAI-compatible inference you can verify. Lists every Morse chat model and streams replies server-side.
-version: 0.1.0
+description: Private, unrestricted, and open-source inference: open-weight models, uncensored builds included, on an OpenAI-compatible API. Lists every Morse chat model and streams replies server-side.
+version: 0.1.1
 license: MIT
 requirements: requests
 """
